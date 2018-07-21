@@ -12,3 +12,4 @@ Topics represents a logical feed which share a specific schema. A topic will hav
 ## Logs
 Logs are append-only streams used to store the underlying data pushed to a topic. Every appended entry in a log can be located through an offset.
 
+## ZooKeeper
